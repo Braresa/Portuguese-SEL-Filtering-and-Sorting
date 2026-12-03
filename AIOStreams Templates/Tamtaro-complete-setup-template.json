@@ -1,11 +1,11 @@
 {
   "metadata": {
-    "id": "tamtaro.complete",
-    "name": "Tamtaro Complete SEL Setup",
+    "id": "braresa.ptbr-complete",
+    "name": "Tamtaro Complete SEL Setup (PT-BR)",
     "description": "Fully configurable all-in-one setup based on Tamtaro's recommended filters, sort orders, and SELs described on the [GitHub](https://git.tamtaro.de). One template for both Debrid/Usenet or P2P users. \n\n * Guides you through API keys, language preferences, optional filters and smart passthroughs during import.\n * Includes optional add-ons and formatter styles. \n * Uses dynamic SELect Engine to retain the number of streams you choose.\n * Uses auto-synced SELs and & [Vidhin's Regexes](https://github.com/Vidhin05/Releases-Regex) so SEL fixes and updates are received automatically.\n * **ⓘ For catalogs, check out GitHub for AIOMetadata configs.**",
     "source": "external",
     "author": "Tamtaro",
-    "version": "3.2.13",
+    "version": "3.2.1308",
     "category": "AIO",
     "serviceRequired": false,
     "changelogUrl": "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/CHANGELOG.md",
@@ -2597,8 +2597,8 @@
     "trusted": false,
     "appliedTemplates": [
       {
-        "id": "tamtaro.complete",
-        "version": "3.2.13"
+        "id": "braresa.ptbr-complete",
+        "version": "3.2.1308"
       }
     ],
     "addonName": {
@@ -3079,7 +3079,7 @@
       },
       {
         "__if": "inputs.languages includes Portuguese (Brazil)",
-        "pattern": "<SYNCED: https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-regex.json>",
+        "pattern": "<SYNCED: https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-regex.json>",
         "name": "",
         "score": 0
       },
@@ -3136,7 +3136,7 @@
       {
         "__if": "inputs.languages includes Portuguese (Brazil)",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-regex.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-regex.json"
         ]
       },
       {
@@ -3147,19 +3147,19 @@
       {
         "__if": "inputs.languages includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-for-nour-Regex.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-for-nour-Regex.json"
         ]
       },
       {
         "__if": "inputs.languages includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-excluded-regex.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-excluded-regex.json"
         ]
       },
       {
         "__if": "inputs.languages includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-french-regex.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-french-regex.json"
         ]
       }
     ],
@@ -3170,31 +3170,31 @@
       {
         "__if": "inputs.coreFilterNonUsenet includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-ESEs-extended.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-ESEs-extended.json"
         ]
       },
       {
         "__if": "inputs.coreFilterNonUsenet includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-ESEs-standard.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-ESEs-standard.json"
         ]
       },
       {
         "__if": "inputs.coreFilterNonUsenet includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-ESE.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-ESE.json"
         ]
       },
       {
         "__if": "inputs.coreFilterNonUsenet includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-PSEs.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-PSEs.json"
         ]
       },
       {
         "__if": "inputs.coreFilterNonUsenet includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-ISEs.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-ISEs.json"
         ]
       },
       {
@@ -3224,7 +3224,7 @@
       {
         "__if": "inputs.coreFilterNonUsenet includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-french-RSE.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-french-RSE.json"
         ]
       },
       {
@@ -3236,7 +3236,7 @@
       {
         "__if": "inputs.coreFilterNonUsenet includes placeholder",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-for-nour-RSE.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-for-nour-RSE.json"
         ]
       }
     ],
@@ -3265,7 +3265,7 @@
       {
         "__if": "inputs.languages includes Portuguese (Brazil)",
         "__value": [
-          "https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-RSE.json"
+          "https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-RSE.json"
         ]
       },
       {
@@ -3845,7 +3845,7 @@
         },
         {
           "__if": "inputs.languages includes Portuguese (Brazil)",
-          "expression": "<SYNCED: https://raw.githubusercontent.com/Tam-Taro/SEL-Filtering-and-Sorting/refs/heads/main/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-RSE.json>",
+          "expression": "<SYNCED: https://raw.githubusercontent.com/Braresa/Portuguese-SEL-Filtering-and-Sorting/refs/heads/ptbr-prod/AIOStreams-SyncedURLs/Tamtaro-synced-portuguese-RSE.json>",
           "score": 0,
           "enabled": true
         },
